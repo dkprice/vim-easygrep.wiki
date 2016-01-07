@@ -1,4 +1,4 @@
-If you have problems with using Ag quickfix list try setting:
+If you have problems with Ag quickfix list try setting:
 
 `set grepprg=ag\ --nocolor\ --nogroup\ --column`
 
